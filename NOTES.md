@@ -3,6 +3,7 @@
 ## Milestones
 - Stage 1 (done): white page, free draw, eraser, text, pan/zoom, undo/redo, autosave, PNG export, light/dark theme, offline PWA.
 - Stage 1.5 (done): pencil, pen, soft brush, calligraphy, watercolour, highlighter; rectangle/circle/triangle; line/arrow; fill bucket; lasso + select/move/resize/rotate; layers; ruler; grid; colour picker. All live in the ⋮ side drawer. Grid and ruler are off by default; the page stays white.
+- Stage 1.6 (done): fixed 100% page (zoom removed on purpose), page colour (saved, undoable, used by export), more shapes (diamond, pentagon, hexagon, star, heart, cross, block arrow).
 - Stage 2 (next): named projects (save/load/rename), export options.
 - Stage 3 (planned): 2D to 3D conversion: extrude, inflate, revolve; rotate and light; bundled Three.js, no CDN.
 
@@ -15,7 +16,7 @@
 
 ## Known issues / limits
 - Text is single-line only.
-- Touch pinch-zoom and two-finger pan are untested on a real device.
+- Two-finger pan is untested on a real device. Use "Recentre page" in the drawer if the page is panned away.
 - Eraser removes whole objects, not parts of a stroke.
 - Fill bucket fills one closed shape (or a stroke that loops back on itself), not areas enclosed by several separate strokes.
 - Ruler holds a stroke straight only if it starts on the ruler's edge.
