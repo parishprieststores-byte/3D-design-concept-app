@@ -4,7 +4,10 @@
 - Stage 1 (done): white page, free draw, eraser, text, pan/zoom, undo/redo, autosave, PNG export, light/dark theme, offline PWA.
 - Stage 1.5 (done): pencil, pen, soft brush, calligraphy, watercolour, highlighter; rectangle/circle/triangle; line/arrow; fill bucket; lasso + select/move/resize/rotate; layers; ruler; grid; colour picker. All live in the ⋮ side drawer. Grid and ruler are off by default; the page stays white.
 - Stage 1.6 (done): fixed 100% page (zoom removed on purpose), page colour (saved, undoable, used by export), more shapes (diamond, pentagon, hexagon, star, heart, cross, block arrow).
-- Stage 2 (next): named projects (save/load/rename), export options.
+- Perf: debounced autosave, cached canvas while drawing, rAF-throttled redraws, dpr capped at 2. After drawing a shape the tool switches to Select.
+- Project file: ⋮ → Save project downloads a .json (objs, layers, bg); Open project loads one (undoable).
+- Frames: each frame is its own page (objs, layers, bg) with its own undo history; project file v2 stores all frames. Merge builds a new frame, one layer per source frame (overlay / side by side / stacked down).
+- Stage 2 (next): named projects inside the app (list/rename), more export options.
 - Stage 3 (planned): 2D to 3D conversion: extrude, inflate, revolve; rotate and light; bundled Three.js, no CDN.
 
 ## Architectural decisions
